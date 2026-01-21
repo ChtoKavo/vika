@@ -1,0 +1,13 @@
+{
+  "name": "shop-project",
+  "version": "1.0.0",
+  "description": "Интернет-магазин электроники",
+  "scripts": {
+    "start": "npm run start:backend & npm run start:frontend",
+    "start:backend": "cd back && npm start",
+    "start:frontend": "cd front && python3 -m http.server 8080 || python -m http.server 8080",
+    "install:all": "cd back && npm install"
+  },
+  "author": "",
+  "license": "ISC"
+}

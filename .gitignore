@@ -1,0 +1,51 @@
+# Зависимости Node.js
+node_modules/
+package-lock.json
+
+# Переменные окружения
+.env
+.env.local
+.env.development
+.env.production
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# База данных (если не нужна в репозитории)
+# back/database.json
+
+# Временные файлы
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Сборка и дистрибутивы
+dist/
+build/
+*.zip
+*.tar.gz
+
+# Кеш
+.cache/
+.npm/
+.eslintcache
+
+# Тестирование
+coverage/
+.nyc_output/
+
+# Прочее
+*.bak
+*.old

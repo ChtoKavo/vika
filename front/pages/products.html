@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карточки товаров</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="container">
+            <h2>Магазин</h2>
+            <div class="nav-links">
+                <a href="cart.html">🛒 Корзина (<span id="cartCount">0</span>)</a>
+                <span id="userInfo"></span>
+                <a href="#" id="logoutBtn">Выйти</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>Каталог товаров</h1>
+        <div id="productsGrid" class="products-grid">
+            <!-- Товары будут загружены динамически -->
+        </div>
+    </div>
+    
+    <script src="../js/products.js"></script>
+</body>
+</html>
